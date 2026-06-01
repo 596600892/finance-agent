@@ -1,0 +1,72 @@
+{
+  "description": "Sample stock universe for FinanceAgent prediction engine",
+  "description_cn": "FinanceAgent 预测引擎示例股票池",
+  "updated": "2026-06-01",
+  "universe": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "price": 175.34,
+      "momentum": 0.65,
+      "sentiment": 0.72,
+      "volume_score": 0.58,
+      "volatility": 0.22,
+      "sector_boost": 0.60,
+      "catalyst_score": 0.55,
+      "vault_score": 0.70
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "price": 332.50,
+      "momentum": 0.70,
+      "sentiment": 0.68,
+      "volume_score": 0.55,
+      "volatility": 0.18,
+      "sector_boost": 0.60,
+      "catalyst_score": 0.62,
+      "vault_score": 0.75
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Technology",
+      "price": 142.80,
+      "momentum": 0.58,
+      "sentiment": 0.62,
+      "volume_score": 0.52,
+      "volatility": 0.25,
+      "sector_boost": 0.55,
+      "catalyst_score": 0.50,
+      "vault_score": 0.65
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc.",
+      "sector": "Consumer Cyclical",
+      "price": 145.20,
+      "momentum": 0.55,
+      "sentiment": 0.60,
+      "volume_score": 0.60,
+      "volatility": 0.28,
+      "sector_boost": 0.50,
+      "catalyst_score": 0.58,
+      "vault_score": 0.60
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "sector": "Automotive",
+      "price": 240.60,
+      "momentum": 0.45,
+      "sentiment": 0.48,
+      "volume_score": 0.70,
+      "volatility": 0.42,
+      "sector_boost": 0.45,
+      "catalyst_score": 0.65,
+      "vault_score": 0.55
+    }
+  ]
+}
